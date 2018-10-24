@@ -2,7 +2,7 @@
 
 ### Codification Standard
 
-Unity uses C# as a base of its scripts, that’s mean that unity doesn’t have its own standard codification; therefore we are going to talk about C# standard codification; however Unity implement a mix of the two standard codification of C# that are pascalcase and camelcase; the next chart shows the conventions of C# is used in unity
+Unity uses C# as a base of its scripts, that’s mean that unity doesn’t have its own standard codification; therefore we are going to talk about C# standard codification; however Unity implement a mix of the two standard codification of C# that are pascalcase and camelcase, as well as C++ Scripts that depend on the libraries for exporting to iOS or Android. The next chart shows the conventions of C#/C++ is used in unity
 TYPE
 C#
 class
